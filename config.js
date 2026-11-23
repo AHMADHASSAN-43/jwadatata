@@ -45,7 +45,7 @@ const config = {
     READ_MESSAGE: 'false',
     AUTO_STATUS_SEEN: 'true',
     OWNER_REACT: 'false',
-    AUTO_LIKE_EMOJI: ['❤️', '🔥', '👑', '🖤', '😍', '💎'],
+    AUTO_LIKE_EMOJI: ['💗', '🎀', '🫶🏻', '🌚', '👀', '🫠'],
     REACT_EMOJIS: ['🌈', '🕊️', '🌚', '🦢', '🎀', '💗', '🌺', '🌝', '🦋', '💐', '👀', '🍂', '🫶', '🤌', '💕', '🫠', '🫀', '🫰', '🪽', '🪐', '🍓', '💍', '🌷'],
     STATUS_REACT_EMOJIS: ['💗', '🎀', '🫶🏻', '🌚', '💐', '🦋'],
     
@@ -100,7 +100,7 @@ const config = {
         PREFIX: '.',
         BOT_NAME: '𝘼𝙃𝙈𝘼𝘿 𝙈𝘿🚩',
         BOT_IMAGE: 'https://files.catbox.moe/2maqd9.jpg',
-        AUTO_LIKE_EMOJI: ['❤️', '🔥', '👑', '🖤', '😍', '💎'],
+        AUTO_LIKE_EMOJI: ['💗', '🎀', '🫶🏻', '🌚', '👀', '🫠'],
         REACT_EMOJIS: ['🌈', '🕊️', '🌚', '🦢', '🎀', '💗', '🌺', '🌝', '🦋', '💐', '👀', '🍂', '🫶', '🤌', '💕', '🫠', '🫀', '🫰', '🪽', '🪐', '🍓', '💍', '🌷'],
         STATUS_REACT_EMOJIS: ['💗', '🎀', '🫶🏻', '🌚', '💐', '🦋'],
       
